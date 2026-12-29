@@ -1,17 +1,17 @@
 {% set name = "jarowinkler" %}
-{% set version = "2.0.1" %}
+{% set version = "2.1.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/jarowinkler-{{ version }}.tar.gz
-  sha256: 7640c79f8d2d5e9eed6691cb49e3018a23b2319daad9a2178df253368b5432b7
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/jarowinkler-{{ version }}.tar.gz
+  sha256: dc9b24cd62220f4da437ec67050dd35210b76665a8657448455f850b18aa0aad
 
 build:
   noarch: python
-  number: 1
+  number: 0
   script:
     - {{ PYTHON }} -m pip install . -vvv
 
